@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="description" content="Soporte técnico, Saint, redes, seguridad electrónica y domótica para hogares y empresas.">
+  <title>Telecom Sistemas | Tecnología para tu hogar y empresa</title>
+
+  <script>
+    tailwind = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              blue: "#0284c7",
+              cyan: "#06b6d4",
+              navy: "#0f172a"
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 6rem;
+    }
+
+    body {
+      background: #0f172a;
+    }
+
+    .hero-grid {
+      background-image:
+        linear-gradient(rgba(148, 163, 184, .045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(148, 163, 184, .045) 1px, transparent 1px);
+      background-size: 44px 44px;
+      mask-image: linear-gradient(to bottom, black, transparent 90%);
+    }
+
+    .hero-glow {
+      background: radial-gradient(ellipse at center, rgba(2, 132, 199, .2), transparent 68%);
+    }
+
+    .service-card {
+      transition: transform .25s ease, border-color .25s ease, background-color .25s ease, box-shadow .25s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(6, 182, 212, .55);
+      background-color: rgba(30, 41, 59, .8);
+      box-shadow: 0 18px 40px rgba(2, 132, 199, .1);
+    }
+
+    .icon-tile {
+      background: linear-gradient(145deg, rgba(2, 132, 199, .2), rgba(6, 182, 212, .08));
+    }
+
+    .gradient-text {
+      background: linear-gradient(90deg, #38bdf8, #67e8f9);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+<body class="overflow-x-hidden text-slate-100 antialiased selection:bg-cyan-400/30 selection:text-white">
+  <header class="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-slate-950/85 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8">
+      <a href="#inicio" class="flex items-center gap-3 text-lg font-bold tracking-tight text-white" aria-label="Telecom Sistemas, inicio">
+        <span class="grid h-10 w-10 place-items-center rounded-xl bg-gradient-to-br from-sky-500 to-cyan-400 text-slate-950 shadow-lg shadow-sky-950/40">
+          <i class="fa-solid fa-tower-broadcast" aria-hidden="true"></i>
+        </span>
+        <span>Telecom <span class="text-cyan-300">Sistemas</span></span>
+      </a>
+
+      <button id="menuToggle" class="grid h-10 w-10 place-items-center rounded-lg border border-white/10 text-slate-200 hover:bg-white/5 md:hidden" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+
+      <nav id="mainNav" class="absolute left-0 right-0 top-full hidden border-b border-white/10 bg-slate-950 px-5 py-5 md:static md:flex md:items-center md:gap-8 md:border-0 md:bg-transparent md:p-0" aria-label="Navegación principal">
+        <a class="nav-link block py-2 text-sm text-slate-300 transition hover:text-cyan-300 md:py-0" href="#inicio">Inicio</a>
+        <a class="nav-link block py-2 text-sm text-slate-300 transition hover:text-cyan-300 md:py-0" href="#servicios">Servicios</a>
+        <a class="nav-link block py-2 text-sm text-slate-300 transition hover:text-cyan-300 md:py-0" href="#nosotros">Nosotros</a>
+        <a class="nav-link block py-2 text-sm text-slate-300 transition hover:text-cyan-300 md:py-0" href="#contacto">Contacto</a>
+        <a class="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-cyan-400 px-4 py-2.5 text-sm font-bold text-slate-950 shadow-lg shadow-cyan-950/30 transition hover:bg-cyan-300 md:mt-0 md:w-auto" href="https://wa.me/?text=Hola%2C%20quiero%20cotizar%20un%20servicio%20tecnol%C3%B3gico." data-whatsapp>
+          <i class="fa-brands fa-whatsapp text-base" aria-hidden="true"></i>
+          Cotizar por WhatsApp
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="relative isolate overflow-hidden pt-32 pb-24 sm:pt-40 sm:pb-32">
+      <div class="hero-grid absolute inset-0 -z-20" aria-hidden="true"></div>
+      <div class="hero-glow absolute -right-48 top-8 -z-10 h-[34rem] w-[56rem] opacity-80" aria-hidden="true"></div>
+      <div class="mx-auto grid max-w-7xl items-center gap-14 px-5 lg:grid-cols-[1.08fr_.92fr] lg:px-8">
+        <div>
+          <div class="mb-7 inline-flex items-center gap-2 rounded-full border border-cyan-300/20 bg-cyan-300/5 px-4 py-2 text-sm font-medium text-cyan-200">
+            <span class="h-2 w-2 rounded-full bg-cyan-300 shadow-[0_0_12px_#06b6d4]" aria-hidden="true"></span>
+            Tecnología que conecta y protege
+          </div>
+          <h1 class="max-w-3xl text-4xl font-extrabold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-6xl">
+            Soluciones Tecnológicas Integrales para tu <span class="gradient-text">Hogar y Empresa</span>
+          </h1>
+          <p class="mt-6 max-w-2xl text-lg leading-8 text-slate-300">
+            Soporte técnico especializado, sistemas administrativos Saint, redes de alta velocidad y seguridad electrónica en un solo lugar.
+          </p>
+          <div class="mt-9 flex flex-col gap-3 sm:flex-row">
+            <a href="#contacto" class="inline-flex items-center justify-center gap-2 rounded-lg bg-sky-600 px-6 py-3.5 font-bold text-white shadow-xl shadow-sky-950/40 transition hover:bg-sky-500">
+              <i class="fa-solid fa-headset" aria-hidden="true"></i>
+              Solicitar Soporte
+            </a>
+            <a href="#servicios" class="inline-flex items-center justify-center gap-2 rounded-lg border border-slate-600 bg-slate-900/60 px-6 py-3.5 font-semibold text-slate-100 transition hover:border-cyan-400/60 hover:bg-slate-800">
+              Ver Servicios
+              <i class="fa-solid fa-arrow-down text-sm text-cyan-300" aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="mt-10 flex flex-wrap gap-x-6 gap-y-3 text-sm text-slate-400">
+            <span class="inline-flex items-center gap-2"><i class="fa-solid fa-circle-check text-cyan-400" aria-hidden="true"></i> Atención para hogar y empresa</span>
+            <span class="inline-flex items-center gap-2"><i class="fa-solid fa-circle-check text-cyan-400" aria-hidden="true"></i> Soluciones a tu medida</span>
+          </div>
+        </div>
+
+        <div class="relative mx-auto w-full max-w-xl" aria-label="Ilustración de servicios tecnológicos conectados">
+          <div class="absolute inset-4 rounded-full bg-sky-500/10 blur-3xl" aria-hidden="true"></div>
+          <div class="relative rounded-3xl border border-white/10 bg-slate-900/70 p-5 shadow-2xl shadow-black/30 backdrop-blur sm:p-7">
+            <div class="flex items-center justify-between border-b border-white/10 pb-5">
+              <div>
+                <p class="text-sm font-semibold text-white">Tu ecosistema tecnológico</p>
+                <p class="mt-1 text-xs text-slate-400">Integrado, conectado y seguro</p>
+              </div>
+              <span class="flex h-10 w-10 items-center justify-center rounded-full bg-cyan-400/10 text-cyan-300">
+                <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+              </span>
+            </div>
+            <div class="relative mt-6 grid grid-cols-2 gap-3 sm:gap-4">
+              <div class="rounded-2xl border border-sky-400/20 bg-sky-400/[.07] p-4">
+                <i class="fa-solid fa-server text-xl text-sky-300" aria-hidden="true"></i>
+                <p class="mt-3 text-sm font-semibold text-white">Sistemas</p>
+                <p class="mt-1 text-xs text-slate-400">Gestión empresarial</p>
+              </div>
+              <div class="rounded-2xl border border-cyan-400/20 bg-cyan-400/[.07] p-4">
+                <i class="fa-solid fa-wifi text-xl text-cyan-300" aria-hidden="true"></i>
+                <p class="mt-3 text-sm font-semibold text-white">Conectividad</p>
+                <p class="mt-1 text-xs text-slate-400">Redes y WiFi</p>
+              </div>
+              <div class="rounded-2xl border border-cyan-400/20 bg-cyan-400/[.07] p-4">
+                <i class="fa-solid fa-video text-xl text-cyan-300" aria-hidden="true"></i>
+                <p class="mt-3 text-sm font-semibold text-white">Seguridad</p>
+                <p class="mt-1 text-xs text-slate-400">Cámaras y accesos</p>
+              </div>
+              <div class="rounded-2xl border border-sky-400/20 bg-sky-400/[.07] p-4">
+                <i class="fa-solid fa-laptop-medical text-xl text-sky-300" aria-hidden="true"></i>
+                <p class="mt-3 text-sm font-semibold text-white">Soporte</p>
+                <p class="mt-1 text-xs text-slate-400">Equipos optimizados</p>
+              </div>
+            </div>
+            <div class="mt-5 flex items-center gap-3 rounded-xl border border-white/10 bg-slate-950/60 p-4">
+              <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-emerald-400/10 text-emerald-300">
+                <i class="fa-solid fa-link" aria-hidden="true"></i>
+              </span>
+              <div>
+                <p class="text-sm font-semibold text-white">Todo trabaja en conjunto</p>
+                <p class="mt-1 text-xs text-slate-400">Un solo equipo para tus necesidades tecnológicas</p>
+              </div>
+              <span class="ml-auto h-2 w-2 shrink-0 rounded-full bg-emerald-400" aria-label="Activo"></span>
+            </div>
+          </div>
+          <div class="absolute -bottom-5 -left-4 -z-10 h-24 w-24 rounded-3xl border border-cyan-300/20 bg-cyan-300/5 sm:-left-7" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios" class="border-y border-white/5 bg-slate-900/65 py-24">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-sm font-bold uppercase tracking-[.2em] text-cyan-300">Nuestros servicios</p>
+          <h2 class="mt-4 text-3xl font-extrabold tracking-tight text-white sm:text-4xl">Tecnología para que todo funcione mejor</h2>
+          <p class="mt-4 leading-7 text-slate-400">Asesoría, instalación y soporte en soluciones tecnológicas para tu hogar o negocio.</p>
+        </div>
+
+        <div class="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="service-card rounded-2xl border border-slate-700/80 bg-slate-800/45 p-6">
+            <div class="icon-tile grid h-12 w-12 place-items-center rounded-xl text-xl text-cyan-300"><i class="fa-solid fa-cash-register" aria-hidden="true"></i></div>
+            <h3 class="mt-5 text-lg font-bold text-white">Sistema Administrativo Saint</h3>
+            <p class="mt-3 text-sm leading-6 text-slate-400">Instalación, configuración, soporte y optimización para la gestión de tu negocio.</p>
+            <a class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-cyan-300 hover:text-cyan-200" href="#contacto">Consultar servicio <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"></i></a>
+          </article>
+
+          <article class="service-card rounded-2xl border border-slate-700/80 bg-slate-800/45 p-6">
+            <div class="icon-tile grid h-12 w-12 place-items-center rounded-xl text-xl text-cyan-300"><i class="fa-solid fa-laptop-medical" aria-hidden="true"></i></div>
+            <h3 class="mt-5 text-lg font-bold text-white">Reparación de PC y Laptops</h3>
+            <p class="mt-3 text-sm leading-6 text-slate-400">Mantenimiento preventivo y correctivo, optimización de rendimiento, respaldo de datos y actualización de hardware.</p>
+            <a class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-cyan-300 hover:text-cyan-200" href="#contacto">Consultar servicio <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"></i></a>
+          </article>
+
+          <article class="service-card rounded-2xl border border-slate-700/80 bg-slate-800/45 p-6">
+            <div class="icon-tile grid h-12 w-12 place-items-center rounded-xl text-xl text-cyan-300"><i class="fa-solid fa-ethernet" aria-hidden="true"></i></div>
+            <h3 class="mt-5 text-lg font-bold text-white">Redes y Cableado Estructurado</h3>
+            <p class="mt-3 text-sm leading-6 text-slate-400">Diseño, instalación y certificación de puntos de red para oficinas y comercios.</p>
+            <a class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-cyan-300 hover:text-cyan-200" href="#contacto">Consultar servicio <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"></i></a>
+          </article>
+
+          <article class="service-card rounded-2xl border border-slate-700/80 bg-slate-800/45 p-6">
+            <div class="icon-tile grid h-12 w-12 place-items-center rounded-xl text-xl text-cyan-300"><i class="fa-solid fa-wifi" aria-hidden="true"></i></div>
+            <h3 class="mt-5 text-lg font-bold text-white">Redes WiFi de Alto Rendimiento</h3>
+            <p class="mt-3 text-sm leading-6 text-slate-400">Configuración de enlaces, repetidores y cobertura total sin zonas muertas.</p>
+            <a class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-cyan-300 hover:text-cyan-200" href="#contacto">Consultar servicio <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"></i></a>
+          </article>
+
+          <article class="service-card rounded-2xl border border-slate-700/80 bg-slate-800/45 p-6">
+            <div class="icon-tile grid h-12 w-12 place-items-center rounded-xl text-xl text-cyan-300"><i class="fa-solid fa-video" aria-hidden="true"></i></div>
+            <h3 class="mt-5 text-lg font-bold text-white">Cámaras de Seguridad (CCTV)</h3>
+            <p class="mt-3 text-sm leading-6 text-slate-400">Instalación de sistemas de videovigilancia HD/IP con monitoreo remoto desde el celular.</p>
+            <a class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-cyan-300 hover:text-cyan-200" href="#contacto">Consultar servicio <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"></i></a>
+          </article>
+
+          <article class="service-card rounded-2xl border border-slate-700/80 bg-slate-800/45 p-6">
+            <div class="icon-tile grid h-12 w-12 place-items-center rounded-xl text-xl text-cyan-300"><i class="fa-solid fa-house-signal" aria-hidden="true"></i></div>
+            <h3 class="mt-5 text-lg font-bold text-white">Domótica y Hogar Inteligente</h3>
+            <p class="mt-3 text-sm leading-6 text-slate-400">Automatización de iluminación, accesos y dispositivos para mayor confort y seguridad.</p>
+            <a class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-cyan-300 hover:text-cyan-200" href="#contacto">Consultar servicio <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"></i></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="nosotros" class="py-24">
+      <div class="mx-auto grid max-w-7xl items-center gap-14 px-5 lg:grid-cols-2 lg:px-8">
+        <div>
+          <p class="text-sm font-bold uppercase tracking-[.2em] text-cyan-300">Sobre nosotros</p>
+          <h2 class="mt-4 text-3xl font-extrabold tracking-tight text-white sm:text-4xl">Un aliado tecnológico, de principio a fin</h2>
+          <p class="mt-5 leading-7 text-slate-400">En Telecom Sistemas ayudamos a hogares y empresas a elegir, implementar y mantener la tecnología que necesitan. Reunimos soporte técnico, conectividad, gestión y seguridad en un mismo lugar.</p>
+          <p class="mt-4 leading-7 text-slate-400">Escuchamos cada necesidad y proponemos soluciones claras, con acompañamiento cercano desde la primera consulta.</p>
+          <a href="#contacto" class="mt-8 inline-flex items-center gap-2 font-semibold text-cyan-300 transition hover:text-cyan-200">
+            Conversemos sobre tu proyecto <i class="fa-solid fa-arrow-right text-sm" aria-hidden="true"></i>
+          </a>
+        </div>
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div class="rounded-2xl border border-slate-700/80 bg-slate-900 p-6">
+            <span class="icon-tile grid h-11 w-11 place-items-center rounded-xl text-lg text-cyan-300"><i class="fa-solid fa-comments" aria-hidden="true"></i></span>
+            <h3 class="mt-4 font-bold text-white">Atención cercana</h3>
+            <p class="mt-2 text-sm leading-6 text-slate-400">Te explicamos las opciones con claridad y sin complicaciones.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-700/80 bg-slate-900 p-6">
+            <span class="icon-tile grid h-11 w-11 place-items-center rounded-xl text-lg text-cyan-300"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i></span>
+            <h3 class="mt-4 font-bold text-white">Soluciones integrales</h3>
+            <p class="mt-2 text-sm leading-6 text-slate-400">Desde un equipo hasta la infraestructura de red de tu negocio.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-700/80 bg-slate-900 p-6 sm:col-span-2">
+            <span class="icon-tile grid h-11 w-11 place-items-center rounded-xl text-lg text-cyan-300"><i class="fa-solid fa-house-laptop" aria-hidden="true"></i></span>
+            <h3 class="mt-4 font-bold text-white">Para hogares y empresas</h3>
+            <p class="mt-2 text-sm leading-6 text-slate-400">Adaptamos cada propuesta al espacio, al uso y a los objetivos de cada cliente.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="border-t border-white/5 bg-slate-900/65 py-20">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="relative overflow-hidden rounded-3xl border border-cyan-300/15 bg-gradient-to-br from-slate-800 to-slate-900 p-8 sm:p-12 lg:p-14">
+          <div class="absolute -right-20 -top-32 h-80 w-80 rounded-full bg-sky-500/10 blur-3xl" aria-hidden="true"></div>
+          <div class="relative grid items-center gap-8 lg:grid-cols-[1fr_auto]">
+            <div class="max-w-2xl">
+              <p class="text-sm font-bold uppercase tracking-[.2em] text-cyan-300">Hablemos</p>
+              <h2 class="mt-4 text-3xl font-extrabold tracking-tight text-white sm:text-4xl">¿Qué necesitas resolver?</h2>
+              <p class="mt-4 leading-7 text-slate-300">Cuéntanos sobre tu proyecto o problema técnico y conversemos sobre la mejor solución para ti.</p>
+            </div>
+            <a class="inline-flex items-center justify-center gap-3 rounded-xl bg-cyan-400 px-6 py-4 font-bold text-slate-950 shadow-lg shadow-cyan-950/30 transition hover:bg-cyan-300" href="https://wa.me/?text=Hola%2C%20quiero%20consultar%20por%20un%20servicio%20de%20Telecom%20Sistemas." data-whatsapp>
+              <i class="fa-brands fa-whatsapp text-xl" aria-hidden="true"></i>
+              Cotizar por WhatsApp
+              <i class="fa-solid fa-arrow-up-right-from-square text-xs" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/5 bg-slate-950 py-8">
+    <div class="mx-auto flex max-w-7xl flex-col gap-5 px-5 sm:flex-row sm:items-center sm:justify-between lg:px-8">
+      <a href="#inicio" class="flex items-center gap-2 font-bold text-white">
+        <i class="fa-solid fa-tower-broadcast text-cyan-300" aria-hidden="true"></i>
+        Telecom Sistemas
+      </a>
+      <p class="text-sm text-slate-500">© <span id="year">2026</span> Telecom Sistemas. Todos los derechos reservados.</p>
+      <a href="#inicio" class="text-sm text-slate-400 transition hover:text-cyan-300">Volver arriba <i class="fa-solid fa-arrow-up ml-1 text-xs" aria-hidden="true"></i></a>
+    </div>
+  </footer>
+
+  <script>
+    const whatsappNumber = "584144961494";
+    const whatsappMessage = "Hola, quiero consultar por un servicio de Telecom Sistemas.";
+    const whatsappLink = whatsappNumber
+      ? `https://wa.me/${whatsappNumber.replace(/\D/g, "")}?text=${encodeURIComponent(whatsappMessage)}`
+      : `https://wa.me/?text=${encodeURIComponent(whatsappMessage)}`;
+
+    document.querySelectorAll("[data-whatsapp]").forEach((link) => {
+      link.href = whatsappLink;
+    });
+
+    const menuToggle = document.getElementById("menuToggle");
+    const mainNav = document.getElementById("mainNav");
+
+    menuToggle.addEventListener("click", () => {
+      const isExpanded = menuToggle.getAttribute("aria-expanded") === "true";
+      menuToggle.setAttribute("aria-expanded", String(!isExpanded));
+      menuToggle.setAttribute("aria-label", isExpanded ? "Abrir menú" : "Cerrar menú");
+      mainNav.classList.toggle("hidden", isExpanded);
+    });
+
+    mainNav.querySelectorAll(".nav-link").forEach((link) => {
+      link.addEventListener("click", () => {
+        mainNav.classList.add("hidden");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Abrir menú");
+      });
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
